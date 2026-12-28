@@ -6,7 +6,7 @@ Maintainer of [Semantica](https://github.com/semantica-agi/semantica) and its en
 
 ## Impact
 
-Across both repositories I have landed 124 merged changes, 58 in the open-source engine and 66 in the enterprise edition, touching more than 1,500 files. The work covers the full path from data ingestion and OWL/SHACL ontology modeling to retrieval, citation, and the policy and audit layer that decides what an agent is allowed to do.
+Across both repositories I have landed 259 merged changes, 59 in the open-source engine and 200 in the enterprise edition, touching more than 3,000 files. The work covers the full path from data ingestion and OWL/SHACL ontology modeling to retrieval, citation, and the policy and audit layer that decides what an agent is allowed to do.
 
 ## Focus
 
